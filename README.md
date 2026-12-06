@@ -1,45 +1,51 @@
 
 # Harsh Choukekar
 
-Aspiring Full Stack Developer | BSc IT Student
+**Aspiring Full Stack Developer | BSc IT Student**
 
-I'm a technology enthusiast interested in web development and software engineering. I enjoy building practical applications, exploring new technologies, and improving my development skills through hands-on projects.
+Passionate about building web applications and exploring software development. I enjoy turning ideas into practical projects while continuously improving my programming and problem-solving skills.
 
----
+## About Me
 
-## ⚡ About Me
-
-- 🎓 BSc IT Student
-- 💻 Aspiring Full Stack Developer
+- 🎓 Pursuing BSc in Information Technology
+- 💻 Interested in Full Stack Development
 - 🌱 Currently learning Python, Flask and JavaScript
-- 🚀 Building practical web development projects
-- 🎯 Focused on strengthening programming fundamentals
+- 🚀 Building practical software projects
+- 📚 Focused on programming fundamentals and continuous learning
 
----
+## Technical Skills
 
-## 🛠️ Languages & Tools
+**Languages**
+- Python
+- JavaScript
+- HTML5
+- CSS3
 
-- Languages: Python, JavaScript, HTML, CSS
-- Frameworks: Flask
-- Database: SQLite
-- Tools: Git, GitHub, VS Code
+**Frameworks & Libraries**
+- Flask
 
----
+**Databases**
+- SQLite
 
-## 📊 GitHub Analytics
+**Tools**
+- Git
+- GitHub
+- VS Code
 
-<!-- GitHub statistics will go here -->
-
----
-
-## 🚀 Featured Projects
+## Featured Projects
 
 ### Eventify
-A Flask-based Event Management System.
+A Flask-based event management application that allows users to explore events, create events and book tickets.
+
+**Technologies:** Python, Flask, SQLite, HTML, CSS
 
 ### ScanDine
 Restaurant management project.
 
+## GitHub Analytics
+
+<!-- GitHub statistics will be added here -->
+
 ---
 
-Building projects, learning continuously, and improving every day.
+*Building, learning and improving through code.*
