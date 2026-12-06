@@ -7,11 +7,11 @@ Passionate about building web applications and exploring software development. I
 
 ## About Me
 
-- 🎓 Pursuing BSc in Information Technology
-- 💻 Interested in Full Stack Development
-- 🌱 Currently learning Python, Flask and JavaScript
-- 🚀 Building practical software projects
-- 📚 Focused on programming fundamentals and continuous learning
+-  Pursuing BSc in Information Technology
+-  Interested in Full Stack Development
+-  Currently learning Python, Flask and JavaScript
+-  Building practical software projects
+-  Focused on programming fundamentals and continuous learning
 
 ## Technical Skills
 
